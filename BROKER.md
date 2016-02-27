@@ -11,3 +11,8 @@ In this scenario, there's one service (`testService1`) running on `host-b.yourdo
 1. The implementation for `testService1` calls [`REGISTER`](REGISTER) when it starts up.
 1. `host-a.yourdomain.com` sends `BROKER12  testService1` to Distributron.
 1. Distributron responds with `   1 host-b.yourdomain.com:8888`.
+
+## Support status
+<table>
+<tr><td>Versions</td><td>0.1.0+</td></tr>
+</table>

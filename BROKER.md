@@ -1,5 +1,5 @@
 <table>
-<tr><td>`BROKER`</td><td>length</td><td>service</td></tr>
+<tr><td><code>BROKER</code></td><td>length</td><td>service</td></tr>
 <tr><td colspan='3'><code>result_count host:port ... | <null></code></td></tr>
 </table>
 

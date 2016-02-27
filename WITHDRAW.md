@@ -15,7 +15,7 @@ In this scenario, there's one service (`testService1`) running on `test-service.
 
 1. The implementation for `testService1` calls [`REGISTER`](REGISTER) when it starts up.
 1. `host-a.yourdomain.com` sends `WITHDRAW45  test-service.yourdomain.com:8888:testService1` to Distributron.
-1. Distributron responds with `OK`
+1. Distributron responds with `OK`.
 
 It's also possible for other services to call `WITHDRAW` on a service that's not responding to their requests.
 
